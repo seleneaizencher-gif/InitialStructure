@@ -18,11 +18,3 @@ class ConductoresService:
         if conductor is None:
             raise NotFoundError(f"No existe el conductor {conductor_id}")
         return to_conductores_response(conductor)
-
-    # ----------------------------------------------------------------- PRÁCTICA 1 (HU1)
-    def create(self, dto: CreateConductoresDTO) -> ConductoresResponseDTO:
-        # TODO:
-        #   1. Normalizar la licencia: sin espacios ni guiones y en mayúsculas.
-        #   2. Si ya existe un conductor con esa licencia -> ConflictError (409).
-        #   3. Crearlo con el repository y devolver el DTO (to_conductores_response).
-        raise NotImplementedError()

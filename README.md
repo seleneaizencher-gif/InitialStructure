@@ -94,7 +94,7 @@ schema (valida, 422) -> router -> DTO -> service (reglas, 400/404/409) -> reposi
 `POST /api/conductores/` — pantalla **Conductores**
 
 | Capa | Archivo | Qué hay que hacer |
-|---|---|---|
+|------|---------|-------------------|
 | Schema | `schemas/conductores_schema.py` | `CreateConductoresSchema` con sus validaciones |
 | DTO | `dtos/conductores_dto.py` | `CreateConductoresDTO` (la respuesta ya está: `ConductoresResponseDTO`) |
 | Repository | `repositories/conductores_repository.py` | `get_by_licencia`, `create` |

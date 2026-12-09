@@ -1,0 +1,9 @@
+1. Caldegoat les da el reposirorio
+
+2. Lo forkean y lo abren en el visual studio code
+
+3. Crean la base de datos en el pgAdmin y le ponen las tablas, abren servers -> localhost -> Databases -> click derecho y tocan crear database -> le ponen el nombre que quieran -> ponen cick derecho en la base de datos y tocan query tool -> Ahi le pegan lo del archivo tables.sql 
+
+4. Abren la carpeta de initial structure y hacen click derecho en el archivo .ps1 o el que les diga calderan para empezar a correr el backend. eso lo tienen que ejecutar con el powershell de windows
+
+5. Al ejecutar
