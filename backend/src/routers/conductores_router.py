@@ -21,6 +21,7 @@ def get_conductor(conductor_id: int, db: Session = Depends(get_db)):
 
 @router.post("/", response_model=ConductoresResponseDTO, status_code=status.HTTP_201_CREATED)
 def create_conductor(payload: CreateConductoresSchema, db: Session = Depends(get_db)):
+    print("ENTRÓ AL ROUTER DE CONDUCTORES")
     # PRÁCTICA 1 — TODO: pasar el schema a CreateConductoresDTO y llamar al service.
     dto = CreateConductoresDTO(**payload.model_dump())
     return ConductoresService(db).create(dto)
