@@ -30,6 +30,15 @@ class ViajeRepository:
     def get_activo_de_pasajero(self, pasajero_id: int) -> Viaje | None:
         # TODO: devolver un viaje del pasajero en estado pendiente, asignado o en curso (o None).
         #   Pista: Viaje.estado.in_([...])
+        return self.db.query(Viaje).filter(
+        Viaje.pasajero_id == pasajero_id,
+        Viaje.estado.in_([
+            ESTADO_PENDIENTE,
+            ESTADO_ASIGNADO,
+            ESTADO_EN_CURSO
+        ])
+    ).first()
+
         ...
 
     def create(self, pasajero_id: int, metodo_pago_id: int, categoria: str, origen: str,

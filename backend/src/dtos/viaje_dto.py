@@ -6,7 +6,13 @@ from pydantic import BaseModel
 # ----------------------------------------------------------------- PRÁCTICA 2
 class CreateViajeDTO(BaseModel):
     # TODO: los datos que el router le pasa al service para crear un viaje
-    pass
+    pasajero: str
+    conductor: str
+    categoria: str
+    origen: str
+    destino: str
+    estado: str
+    distancia_km: float
 
 
 # ----------------------------------------------------------------- PRÁCTICA 3
